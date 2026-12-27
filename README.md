@@ -261,3 +261,58 @@ organizational records, or restricted evidence is included.
 
 Developed as part of my graduate cybersecurity education
 at the University of Maryland Global Campus.
+
+
+## Supporting Professional Work Samples
+
+The following documents summarize completed graduate
+cybersecurity coursework and demonstrate my ability to
+develop incident response plans, assess risks, recommend
+security controls, and evaluate regulatory requirements.
+
+### 1. Enterprise Incident Response Timeline
+
+Demonstrates incident classification, escalation,
+containment, recovery planning, cross-functional
+coordination, and business continuity objectives.
+
+[View Incident Response Timeline (PDF)](incident-response-timeline.pdf)
+
+### 2. Enterprise Cybersecurity Risk Assessment
+
+Demonstrates organizational risk identification,
+governance analysis, security control selection,
+asset management, and mitigation recommendations.
+
+[View Enterprise Risk Assessment (PDF)](enterprise-risk-assessment.pdf)
+
+### 3. Ransomware Mitigation and Resilience Plan
+
+Demonstrates strategic cybersecurity planning,
+ransomware mitigation, third-party risk management,
+zero-trust recommendations, and recovery planning.
+
+[View Ransomware Mitigation Plan (PDF)](ransomware-mitigation-plan.pdf)
+
+### 4. Breach Response and Compliance Coordination
+
+Demonstrates regulatory awareness, forensic evidence
+preservation, breach response coordination,
+and incident response readiness planning.
+
+[View Breach Response and Compliance (PDF)](breach-response-compliance.pdf)
+
+### 5. API Security Risk Assessment Matrix
+
+Demonstrates vulnerability identification,
+likelihood and impact assessment, risk prioritization,
+and recommended technical security controls.
+
+[View API Security Risk Matrix (PDF)](api-security-risk-matrix.pdf)
+
+---
+
+These supporting documents are condensed academic
+work samples. Proposed controls, risk ratings,
+and response objectives do not represent verified
+production implementations or consulting engagements.
